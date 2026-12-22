@@ -1,0 +1,25 @@
+The number of matched atoms = 12
+RMSD = 1.38
+Structure Overlap = 12.00
+Fragment Score = 1.00
+Topology Score = 1.00
+The number of  CA  atoms of esmfold = 100
+The number of  CA  atoms of alphafold2 = 100
+The number of identical residues = 3
+The number of identical residues with Heuristics= 3
+
+MATCHED ATOM PAIRS BETWEEN:
+esmfold                                      alphafold2
+Chain   ResNum       ResName        Atom        Chain     ResNum       ResName        Atom
+A         37           ASN           CA           A         40           LYS           CA 
+A         38           LYS           CA           A         41           ILE           CA 
+A         39           ALA           CA           A         42           ALA           CA 
+A         40           LYS           CA           A         43           LYS           CA 
+A         41           ILE           CA           A         44           CYS           CA 
+A         42           ALA           CA           A         45           PRO           CA 
+A         43           LYS           CA           A         46           LEU           CA 
+A         44           CYS           CA           A         47           ARG           CA 
+A         45           PRO           CA           A         48           THR           CA 
+A         46           LEU           CA           A         49           LYS           CA 
+A         48           THR           CA           A         50           THR           CA 
+A         49           LYS           CA           A         51           GLY           CA 

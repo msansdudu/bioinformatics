@@ -1,0 +1,30 @@
+The number of matched atoms = 17
+RMSD = 1.18
+Structure Overlap = 17.00
+Fragment Score = 1.00
+Topology Score = 1.00
+The number of  CA  atoms of esmfold = 100
+The number of  CA  atoms of alphafold2 = 100
+The number of identical residues = 2
+The number of identical residues with Heuristics= 2
+
+MATCHED ATOM PAIRS BETWEEN:
+esmfold                                      alphafold2
+Chain   ResNum       ResName        Atom        Chain     ResNum       ResName        Atom
+A         75           SER           CA           A          5           ASP           CA 
+A         76           GLU           CA           A          6           GLY           CA 
+A         77           THR           CA           A          7           LEU           CA 
+A         78           SER           CA           A          8           LYS           CA 
+A         79           GLN           CA           A          9           LEU           CA 
+A         80           ALA           CA           A         10           GLU           CA 
+A         81           LYS           CA           A         11           THR           CA 
+A         82           GLY           CA           A         12           GLU           CA 
+A         83           GLU           CA           A         13           LEU           CA 
+A         84           LYS           CA           A         14           LEU           CA 
+A         85           ASN           CA           A         15           ASP           CA 
+A         86           GLY           CA           A         16           GLY           CA 
+A         87           MET           CA           A         17           LYS           CA 
+A         88           THR           CA           A         18           THR           CA 
+A         89           PHE           CA           A         19           LYS           CA 
+A         90           SER           CA           A         20           LEU           CA 
+A         91           SER           CA           A         21           ILE           CA 
